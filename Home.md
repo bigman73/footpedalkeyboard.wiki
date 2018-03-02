@@ -2,6 +2,8 @@ Welcome to the footpedalkeyboard wiki!
 
 
 ### Korg EC5 Cable Wiring
+* Note: The diagram assumes you're looking at the cable side which is not connected to the Korg EC5 module, since when you cut the cable this is the side that you will 'seeing'. To avoid confusion, follow the color coding of the wires.
+
 ![alt text](https://raw.githubusercontent.com/bigman73/footpedalkeyboard/master/FootPedalKeyboardFirmware/Korg%20EC5%20Cable%20Schematic.png  "Korg EC5 Cable Wiring")
 
 Korg Pedal   | Korg Wire Color | Soldered Wire
