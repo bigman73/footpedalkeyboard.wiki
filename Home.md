@@ -1,5 +1,6 @@
 Welcome to the footpedalkeyboard wiki!
 
+
 ### Korg EC5 Cable Wiring
 ![alt text](https://raw.githubusercontent.com/bigman73/footpedalkeyboard/master/FootPedalKeyboardFirmware/Korg%20EC5%20Cable%20Schematic.png  "Korg EC5 Cable Wiring")
 
@@ -12,6 +13,8 @@ C | Grey | Grey
 D | Green | Green
 E | Blue | Blue
 
+## Fritizing
+![alt text](https://raw.githubusercontent.com/bigman73/footpedalkeyboard/master/fritzing/FritizingScreenshot.png "foot pedal keyboard breadboard schematics")
 
 ## Teensy-LC
 https://www.pjrc.com/store/teensylc.html
