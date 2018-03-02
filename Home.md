@@ -4,7 +4,7 @@ Welcome to the footpedalkeyboard wiki!
 ### Korg EC5 Cable Wiring
 * Note: The diagram assumes you're looking at the cable side which is not connected to the Korg EC5 module, since when you cut the cable this is the side that you will 'seeing'. To avoid confusion, follow the color coding of the wires.
 
-![alt text](https://raw.githubusercontent.com/bigman73/footpedalkeyboard/master/FootPedalKeyboardFirmware/Korg%20EC5%20Cable%20Schematic.png  "Korg EC5 Cable Wiring")
+![alt text](https://raw.githubusercontent.com/bigman73/footpedalkeyboard/master/images/Korg%20EC5%20Cable%20Schematic.png  "Korg EC5 Cable Wiring")
 
 Korg Pedal   | Korg Wire Color | Soldered Wire
 ------------ | --------------- | -------------
@@ -20,7 +20,7 @@ E | Blue | Blue
 
 ## Teensy-LC
 https://www.pjrc.com/store/teensylc.html
-![alt text](https://github.com/bigman73/footpedalkeyboard/blob/master/FootPedalKeyboardFirmware/teensylc_front_pinout.png?raw=true "Teensy LC pinout")
+![alt text](https://github.com/bigman73/footpedalkeyboard/blob/master/images/teensylc_front_pinout.png?raw=true "Teensy LC pinout")
 
 
 
