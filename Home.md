@@ -29,5 +29,5 @@ Part | Part Name | Cost | Source | Part Number
 ------------ | --------------- | ------------- | ----------- | --------
 1 | Korg 5-Switch Multi-Function Pedalboard | $80 | Amazon | B0012SO47E
 2 | Teensy-LC USB Development Board with Pins | $14.64 | PJRC.com | TEENSYLC_PINS
-3 | LED x 5 | cents | ebay/radioshack |  Pick 5 different colors
+3 | LED x 5 | cents | ebay/radioshack/amazon |  Pink/Orange/White/Green/Blue
 4 | LED resistors x 5 | cents | ebay/radioshack | 100-220 ohm
