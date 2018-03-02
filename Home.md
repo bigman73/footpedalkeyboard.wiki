@@ -12,9 +12,17 @@ C | Grey | Grey
 D | Green | Green
 E | Blue | Blue
 
+
+## Teensy-LC
+https://www.pjrc.com/store/teensylc.html
+![alt text](https://github.com/bigman73/footpedalkeyboard/blob/master/FootPedalKeyboardFirmware/teensylc_front_pinout.png?raw=true "Teensy LC pinout")
+
+
+
 ## BOM - Bill Of Materials
 Part | Part Name | Cost | Source | Part Number
 ------------ | --------------- | ------------- | ----------- | --------
 1 | Korg 5-Switch Multi-Function Pedalboard | $80 | Amazon | B0012SO47E
-2 | Teensyduino | $11.95 | TBD | TBD
-3 | LED x 5 | TBD | TBD | TBD
+2 | Teensy-LC USB Development Board with Pins | $14.64 | PJRC.com | TEENSYLC_PINS
+3 | LED x 5 | cents | ebay/radioshack |  Pick 5 different colors
+4 | LED resistors x 5 | cents | ebay/radioshack | 100-220 ohm
